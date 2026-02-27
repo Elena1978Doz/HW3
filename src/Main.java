@@ -1,20 +1,21 @@
 //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 void main() {
-    System.out.println("Задача1");
+   // System.out.println("Задача1");
     int clientOS = 0;
     if (clientOS == 0) {
         System.out.println("Установите версию приложения для iOS по ссылке");
     } else if (clientOS == 1) {
         System.out.println("Установите версию приложения для Android по ссылке");
-    } else {
-        System.out.println("Неверное выражение");
+    } else {System.out.println("Неверное выражение");
     }
     //System.out.println("Задача2");
     int clientDeviceYear = 2020;
     if (clientOS == 0 && clientDeviceYear < 2015) {
         System.out.println("Установите облегченную версию приложения для iOS по ссылке");
     } else if (clientOS == 0 && clientDeviceYear >= 2015) {
+        System.out.println("Установите версию приложения для iOS по ссылке");
+    } else if (clientOS == 1 && clientDeviceYear < 2015) {
         System.out.println("Установите облегченную версию приложения для Android по ссылке");
     } else if (clientOS == 1) {
         System.out.println("Установите версию приложения для Android по ссылке");
@@ -31,20 +32,20 @@ void main() {
         System.out.println(year + " год не является високосным");
     }
     //System.out.println("Задача4");
-    int deliveryDistanct = 95;
+    int deliveryDistanot = 95;
     int deliveryDays;
-    if (deliveryDistanct <= 20) {
+    if (deliveryDistanot <= 20) {
         deliveryDays = 1;
-    }  else if (deliveryDistanct > 20 && deliveryDistanct < 60) {
+    } else if (deliveryDistanot > 20 && deliveryDistanot < 60) {
         deliveryDays = 2;
-    } else if (deliveryDistanct < 100) {
+    } else if (deliveryDistanot < 100) {
         deliveryDays = 3;
         System.out.println(" Доставка невозможна");
     } else {
         deliveryDays = -1;
     }
     if (deliveryDays != -1) {
-        System.out.println(" Потребуется дней:" +  deliveryDays );
+        System.out.println(" Потребуется дней:" + deliveryDays);
     } else {
         System.out.println(" Доставка невозможна");
     }
@@ -74,8 +75,6 @@ void main() {
         default:
             System.out.println(" Программа не работает");
     }
-
-
 
 
 }
